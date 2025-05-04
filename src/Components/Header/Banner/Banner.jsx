@@ -15,7 +15,7 @@ function Banner() {
                 Search Now 
             </button>
         </div>
-        <div className='mt-[24px] flex md:flex-row flex-col gap-[24px]'>
+        <div className='mt-[24px] flex lg:flex-row flex-col gap-[24px]'>
               <img src="/images/banner-img-1.png" alt="" className='w-[578px] rounded-3xl'/>
               <img src="/images/doctors.png" alt="" className='w-[578px] rounded-3xl'/>
               
