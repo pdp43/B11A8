@@ -30,7 +30,7 @@ function Navbar() {
   <div
         className="flex justify-center items-center gap-[48px] text-[#0F0F0F]/[70%] font-medium text-lg ">
        <NavLink to="/" className={({ isActive }) => isActive ? "bg-[#176AE5] text-white font-md text-lg px-[30px] py-[15px] rounded-full cursor-pointer" : "hover:bg-white hover:border-2 hover:p-3 hover:rounded-full hover:border-[#176AE5] hover:text-[#176AE5] duration-200"}>Home</NavLink>
-       <NavLink to="/booking" className={({ isActive }) => isActive ? "bg-[#176AE5] text-white font-md text-lg px-[30px] py-[15px] rounded-full cursor-pointer" : ""}>My-Bookings</NavLink>
+       <NavLink to="/booking" className={({ isActive }) => isActive ? "bg-[#176AE5] text-white font-md text-lg px-[30px] py-[15px] rounded-full cursor-pointer" : "hover:bg-white hover:border-2 hover:p-3 hover:rounded-full hover:border-[#176AE5] hover:text-[#176AE5] duration-200" }>My-Bookings</NavLink>
        <NavLink to="/blog" className={({ isActive }) => isActive ? "bg-[#176AE5] text-white font-md text-lg px-[30px] py-[15px] rounded-full cursor-pointer" : ""}>Blogs</NavLink>
        <NavLink to="*" className={({ isActive }) => isActive ? "bg-[#176AE5] text-white font-md text-lg px-[30px] py-[15px] rounded-full cursor-pointer" : ""}>Contact Us</NavLink>
       </div>
