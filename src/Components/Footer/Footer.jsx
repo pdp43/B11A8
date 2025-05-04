@@ -14,7 +14,7 @@ function Footer() {
          font-medium text-lg pb-[32px] border-b border-b-[#0F0F0F]/[20%] w-[1061px]'>
         <NavLink to="/" className={({ isActive }) => isActive ? "bg-[#176AE5] text-white font-md text-lg px-[30px] py-[15px] rounded-full cursor-pointer" : "hover:bg-white hover:border-2 hover:p-3 hover:rounded-full hover:border-[#176AE5] hover:text-[#176AE5] duration-200" }>Home</NavLink>
         <NavLink to="/booking" className={({ isActive }) => isActive ? "bg-[#176AE5] text-white font-md text-lg px-[30px] py-[15px] rounded-full cursor-pointer" : "hover:bg-white hover:border-2 hover:p-3 hover:rounded-full hover:border-[#176AE5] hover:text-[#176AE5] duration-200" }>My-Bookings</NavLink>
-        <NavLink to="/blog" className={({ isActive }) => isActive ? "bg-[#176AE5] text-white font-md text-lg px-[30px] py-[15px] rounded-full cursor-pointer" : ""}>Blogs</NavLink>
+        <NavLink to="/blog" className={({ isActive }) => isActive ? "bg-[#176AE5] text-white font-md text-lg px-[30px] py-[15px] rounded-full cursor-pointer" : "hover:bg-white hover:border-2 hover:p-3 hover:rounded-full hover:border-[#176AE5] hover:text-[#176AE5] duration-200" }>Blogs</NavLink>
         <NavLink to="*" className={({ isActive }) => isActive ? "bg-[#176AE5] text-white font-md text-lg px-[30px] py-[15px] rounded-full cursor-pointer" : ""}>Contact Us</NavLink>
         </div>
         {/* social */}
